@@ -139,21 +139,3 @@ The analysis generates:
 
 The analysis helps identify profitable product categories, understand customer purchasing patterns, evaluate discount strategies and discover regional performance differences.
 
-## Future Improvements
-
-- Predictive sales forecasting.
-- Advanced customer clustering.
-- Machine learning-based profitability prediction.
-- Interactive analytical dashboard.
-
-## Author
-
-**Komal Patil**
-
-Computer Science Engineering | AI & Data Science
-
-GitHub: https://github.com/Komal-Patil23
-
----
-
-*This project was developed for practical application of data analytics, statistical analysis and business intelligence concepts.*
