@@ -1,0 +1,1 @@
+Introduce the Kaggle dataset; explain cleaning and derived fields; run the pipeline; walk through KPI, monthly, category, region, discount, RFM and statistical outputs; finish with three data-backed recommendations.

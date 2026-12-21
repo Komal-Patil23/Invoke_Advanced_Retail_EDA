@@ -1,0 +1,45 @@
+{
+  "kpis": {
+    "sales": 2297200.86,
+    "profit": 286397.02,
+    "orders": 5009,
+    "customers": 793,
+    "units": 37873,
+    "average_order_value": 458.61,
+    "profit_margin_pct": 12.47
+  },
+  "quality_audit": {
+    "rows_after_dedup": 9994,
+    "missing_by_column": {
+      "RowID": 0,
+      "OrderID": 0,
+      "OrderDate": 0,
+      "ShipDate": 0,
+      "ShipMode": 0,
+      "CustomerID": 0,
+      "CustomerName": 0,
+      "Segment": 0,
+      "Country": 0,
+      "City": 0,
+      "State": 0,
+      "PostalCode": 0,
+      "Region": 0,
+      "ProductID": 0,
+      "Product": 0,
+      "Category": 0,
+      "SubCategory": 0,
+      "Sales": 0,
+      "Quantity": 0,
+      "Discount": 0,
+      "Profit": 0,
+      "UnitPrice": 0,
+      "Cost": 0,
+      "ProfitMargin": 0,
+      "ShipDays": 0
+    }
+  },
+  "welch_consumer_vs_corporate_profit": {
+    "t": -0.7882088154180371,
+    "p": 0.4306329121573595
+  }
+}
